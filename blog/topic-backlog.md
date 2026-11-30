@@ -2,7 +2,7 @@
 
 One post a week, published on Fridays (from 20 Nov 2026). Each maps to one Amatchless service, links to /services/ or /ai-automation/ plus the closest case study, and ends with the discovery-call CTA.
 
-**Scheduled posts live in the calendar files**, which has the full keyword set, intent and ranking notes for each: [calendars/content-calendar-2026-11-12.md](calendars/content-calendar-2026-11-12.md) (November and December 2026). A new calendar for the coming month is made on the last day of each month from this backlog (scheduled task). Search volumes not yet checked; run the primary keywords through Google Keyword Planner (India) and reorder if needed.
+**Scheduled posts live in the calendar files**: [calendars/content-calendar-2026-11-27-strategy-sheet.md](calendars/content-calendar-2026-11-27-strategy-sheet.md) (full briefs, 27 Nov 2026 to 5 Mar 2027) and the monthly reviews, latest [calendars/content-calendar-2026-12.md](calendars/content-calendar-2026-12.md) (December 2026). A new calendar for the coming month is made on the last day of each month from this backlog (scheduled task). Search volumes not yet checked; run the primary keywords through Google Keyword Planner (India) and reorder if needed.
 
 ## Scheduled
 
@@ -15,9 +15,13 @@ From 27 Nov 2026 the owner's strategy sheet runs in sheet order (adopted 19 Nov 
 | 3 | 18 Nov | **Live** | How to Get More Google Reviews in India (and Rank Higher on Google Maps) | how to get more google reviews |
 | 4 | Fri 20 Nov | Live (20 Nov) | Meta Ads for D2C Brands in India: Budgets, Break-even ROAS and What 4x Looks Like | meta ads for d2c brands india |
 | 5 | Fri 27 Nov | Live (27 Nov) | SEO Packages in Delhi: What Each Price Tier Includes and What to Ask Before You Pay | seo packages in delhi |
-| 6 to 19 | Fri 4 Dec to Fri 5 Mar | Planned | Strategy sheet posts 2 to 15, in sheet order | see the calendar |
+| 6 | Fri 4 Dec | Planned | SEO Consultant vs SEO Agency in Delhi NCR: Which Is Right for Your Business Stage? | seo consultant in delhi |
+| 7 | Fri 11 Dec | Planned | Local SEO in Delhi: How to Rank in Google Maps and 'Near Me' Searches (Step-by-Step) | local seo in delhi |
+| 8 | Fri 18 Dec | Planned | Expert SEO Services: What a Professional SEO Retainer Should Include in 2026 (Rankings and AI Answers) | expert seo services |
+| 9 | Fri 25 Dec | Planned | SEO Marketing vs Digital Marketing: What an SEO Marketing Agency Does and When You Need More | seo marketing agency |
+| 10 to 19 | Fri 1 Jan to Fri 5 Mar 2027 | Planned | Strategy sheet posts 6 to 15, in sheet order | see the strategy-sheet calendar |
 
-## Unscheduled backlog (pick from here for January 2027 onwards)
+## Unscheduled backlog (for after the strategy sheet ends, from 12 Mar 2027, or if the owner asks)
 
 | Priority | Working title | Primary keyword | Service / internal links | Why it can rank |
 |---|---|---|---|---|
@@ -28,6 +32,10 @@ From 27 Nov 2026 the owner's strategy sheet runs in sheet order (adopted 19 Nov 
 | 5 | SEO Cost in India for Small Businesses (Monthly Packages Explained) | seo cost in india | SEO | Crowded by upGrowth and agencies; publish once the blog has authority |
 | 6 | Google Ads Cost in India: CPCs by Industry and How Much to Budget | google ads cost in india | Digital Marketing & Ads | Crowded, so publish once the blog has some authority |
 | 7 | Custom Software vs Off-the-Shelf Tools: When a Small Business Should Build | custom software for small business | Custom Software & Web · /ai-automation/ | OpenXcell writes it for enterprises; SMB version open |
+| 8 | Google Business Profile Suspended? How to Reinstate It (India, Step-by-Step) | google business profile suspended | SEO (local) · /how-to-get-more-google-reviews/, Dec local SEO post | Added 30 Nov 2026. Help-forum and thin agency posts rank; extends the local cluster |
+| 9 | SEO for Doctors and Clinics in Delhi: Getting Found on Google Maps | seo for doctors in delhi | SEO · strategy post 9 (doctors) | Added 30 Nov 2026. Local + niche, directories dominate; pairs with the doctors post |
+| 10 | Instagram Marketing Cost in India: What Brands Pay for Content, Management and Ads | instagram marketing cost india | Content, Social & Branding · /influencer-marketing-cost-in-india/ | Added 30 Nov 2026. Uses the owner's social media price (from ₹20,000/month); cost posts are the blog's strongest format |
+| 11 | How Long Does SEO Take to Work? Realistic Timelines for a New Website in India | how long does seo take | SEO · /seo-packages-delhi-pricing-guide/ | Added 30 Nov 2026. Global question SERP; an India, new-domain angle with month-by-month milestones is missing |
 
 ### Moved here from the old calendar (19 Nov 2026), not scheduled
 
@@ -35,9 +43,8 @@ These cover services the strategy sheet does not (AI search, automation, seasona
 
 - How to Show Up in ChatGPT and Google AI Overviews: A GEO Guide for Indian Businesses (how to rank in chatgpt) · SEO incl. AEO/GEO
 - WhatsApp Automation for Small Business in India: 7 Flows That Win Customers (whatsapp automation for business) · Process Automation
-- Digital Marketing Trends 2027 for Indian Small Businesses (digital marketing trends 2027 india) · seasonal, Dec
+- Digital Marketing Trends 2027 for Indian Small Businesses (digital marketing trends 2027 india) · seasonal; December slots are taken by the sheet, so only if the owner asks
 - Marketing Budget for Small Business in India 2027 (marketing budget for small business india) · seasonal, Dec/Jan
-- Website Development Cost in India: now post 10 of the strategy sheet (29 Jan 2027); use the sheet's brief.
 
 Full briefs for these are in `calendars/content-calendar-2026-11-12.md` (weeks 5 to 9).
 
