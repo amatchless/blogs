@@ -71,7 +71,7 @@ SEO charges in Delhi come in three main shapes. Most small and mid-sized busines
 
 Retainer and audit ranges come from ZestRank and Beyond DigitA (sources 1 and 2). ZestRank quotes its figures excluding GST.
 
-Who does the work also moves the price. Beyond DigitA's 2026 guide puts freelancers at about **₹8,000 to ₹25,000** a month, small agencies at **₹25,000 to ₹60,000**, and large agencies at **₹1,00,000+**, while an in-house SEO hire costs roughly **₹40,000 to ₹80,000** a month in salary.
+Who does the work also moves the price. Beyond DigitA's 2026 guide puts freelancers at about **₹8,000 to ₹25,000** a month, small agencies at **₹25,000 to ₹60,000**, and large agencies at **₹1,00,000+**, while an in-house SEO hire costs roughly **₹40,000 to ₹80,000** a month in salary. Not sure which to hire? Our guide to [SEO consultant vs SEO agency in Delhi NCR](https://amatchless.com/seo-consultant-vs-seo-agency-delhi-ncr/) compares them by business stage.
 
 <a id="by-business-type"></a>
 ### SEO charges in Delhi by business type

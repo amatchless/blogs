@@ -2,7 +2,7 @@
 PUBLISHING DETAILS (do not paste this block into WordPress body)
 
 SEO title (58 chars):   SEO Consultant in Delhi vs SEO Agency: Which to Hire? (2026)
-Meta description:       Hiring an SEO consultant in Delhi or an agency? Compare cost, speed and accountability by business stage, see the hybrid model and 10 questions to ask first.
+Meta description:       Hiring an SEO consultant in Delhi or an agency? Compare cost, speed and accountability by stage, see the hybrid model and 10 questions to ask first.
 Slug:                   /seo-consultant-vs-seo-agency-delhi-ncr/
 Category:               SEO
 Tags:                   India, Delhi, SEO, Gurgaon, Hiring an SEO

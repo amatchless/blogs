@@ -76,7 +76,7 @@ def tag_id(name):
         print('could not create tag', name); return None
 tags = [t for t in (tag_id(n) for n in ['India', 'Delhi', 'SEO', 'Gurgaon', 'Hiring an SEO']) if t]
 
-desc = ('Hiring an SEO consultant in Delhi or an agency? Compare cost, speed and accountability by business stage, see the hybrid model and 10 questions to ask first.')
+desc = ('Hiring an SEO consultant in Delhi or an agency? Compare cost, speed and accountability by stage, see the hybrid model and 10 questions to ask first.')
 post = {
     'title': 'SEO Consultant vs SEO Agency in Delhi NCR: Which Is Right for Your Business Stage?',
     'slug': 'seo-consultant-vs-seo-agency-delhi-ncr', 'status': 'draft', 'content': content, 'excerpt': desc,
