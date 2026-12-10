@@ -12,6 +12,7 @@ Fixed for every cover (brand and crop rules): 1600x1000 JPG, brand palette and f
 | 4 | Meta ads for D2C brands India | Mint with diagonal stripes | Centred question headline, then a tilted object left with two stacked sticker cards right | A till receipt (ad spend, GST, sales, ROAS 4.0x), rupee coins at the edges |
 | 5 | SEO packages in Delhi (pricing guide) | Off-white with a thick purple frame and inner ink border | Pill + centred question headline, then a curved string across with three hanging items, logo pill at the bottom centre | Three swing price tags (Entry / Growth / Advanced with ₹ ranges), magnifying glass and sparkles at the edges |
 | 6 | SEO consultant vs SEO agency in Delhi NCR | Diagonal split: yellow left, purple right, ink split line, faint dot grids at the edges | Headline in a tilted white card on top, then two tilted cards side by side with a big pink VS badge between them, logo pill bottom centre | One-person avatar vs a four-person team (consultant vs agency), giant question mark and sparkles at the edges |
+| 7 | Local SEO in Delhi (Google Maps and near me) | Orange (#FF7A1A) with concentric radar rings (some dashed) and square-dot grids at the edges | Search-bar card on top, big two-line headline in the centre, a pink map pin at the bottom centre with tilted area tags around it, logo pill bottom centre | "near me" search bar + location pin with distance rings and Delhi area tags (Rohini, Dwarka, Laxmi Nagar, Saket) |
 
 ## Ideas not used yet
 
