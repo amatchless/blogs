@@ -11,7 +11,7 @@ Live on amatchless.com (WordPress, checked via REST API): AI automation (`/ai-au
 | # | Publish (Fri) | Title | Primary keyword | Slug | Status |
 |---|---|---|---|---|---|
 | Sheet 2 | 4 Dec 2026 | SEO Consultant vs SEO Agency in Delhi NCR: Which Is Right for Your Business Stage? | seo consultant in delhi | `/seo-consultant-vs-seo-agency-delhi-ncr/` | Live (4 Dec, WP 134) |
-| Sheet 3 | 11 Dec 2026 | Local SEO in Delhi: How to Rank in Google Maps and 'Near Me' Searches (Step-by-Step) | local seo in delhi | `/local-seo-delhi-google-maps-guide/` | Planned |
+| Sheet 3 | 11 Dec 2026 | Local SEO in Delhi: How to Rank in Google Maps and 'Near Me' Searches (Step-by-Step) | local seo in delhi | `/local-seo-delhi-google-maps-guide/` | Draft (WP 143, publishes 11 Dec) |
 | Sheet 4 | 18 Dec 2026 | Expert SEO Services: What a Professional SEO Retainer Should Include in 2026 (Rankings and AI Answers) | expert seo services | `/expert-seo-services-what-to-expect/` | Planned |
 | Sheet 5 | 25 Dec 2026 | SEO Marketing vs Digital Marketing: What an SEO Marketing Agency Does and When You Need More | seo marketing agency | `/seo-marketing-vs-digital-marketing/` | Planned |
 
