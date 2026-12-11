@@ -16,7 +16,7 @@ From 27 Nov 2026 the owner's strategy sheet runs in sheet order (adopted 19 Nov 
 | 4 | Fri 20 Nov | Live (20 Nov) | Meta Ads for D2C Brands in India: Budgets, Break-even ROAS and What 4x Looks Like | meta ads for d2c brands india |
 | 5 | Fri 27 Nov | Live (27 Nov) | SEO Packages in Delhi: What Each Price Tier Includes and What to Ask Before You Pay | seo packages in delhi |
 | 6 | Fri 4 Dec | Live (4 Dec) | SEO Consultant vs SEO Agency in Delhi NCR: Which Is Right for Your Business Stage? | seo consultant in delhi |
-| 7 | Fri 11 Dec | Planned | Local SEO in Delhi: How to Rank in Google Maps and 'Near Me' Searches (Step-by-Step) | local seo in delhi |
+| 7 | Fri 11 Dec | Live (11 Dec) | Local SEO in Delhi: How to Rank in Google Maps and 'Near Me' Searches (Step-by-Step) | local seo in delhi |
 | 8 | Fri 18 Dec | Planned | Expert SEO Services: What a Professional SEO Retainer Should Include in 2026 (Rankings and AI Answers) | expert seo services |
 | 9 | Fri 25 Dec | Planned | SEO Marketing vs Digital Marketing: What an SEO Marketing Agency Does and When You Need More | seo marketing agency |
 | 10 to 19 | Fri 1 Jan to Fri 5 Mar 2027 | Planned | Strategy sheet posts 6 to 15, in sheet order | see the strategy-sheet calendar |

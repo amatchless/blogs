@@ -86,7 +86,7 @@ So reviews are one lever among several. Here are all the levers you control, in 
 | Services and products | List each service with a short description | More searches your profile can match |
 | Website and links | A fast site with a page per service and your city in the text; local links (associations, press, directories) | Relevance and prominence |
 
-Third-party studies by local SEO tool makers also find that review count, how recent the reviews are, and the words customers use in them all go hand in hand with higher map positions. These are correlations, not rules Google has published, and you can't ask customers to use particular words (more on that in section 8). The practical lesson is simple: more genuine reviews, arriving steadily, from customers who describe what you actually did.
+Third-party studies by local SEO tool makers also find that review count, how recent the reviews are, and the words customers use in them all go hand in hand with higher map positions. These are correlations, not rules Google has published, and you can't ask customers to use particular words (more on that in section 8). The practical lesson is simple: more genuine reviews, arriving steadily, from customers who describe what you actually did. For the rest of the Maps picture (your profile, NAP, area pages and tracking), see our step-by-step guide to [local SEO in Delhi](https://amatchless.com/local-seo-delhi-google-maps-guide/).
 
 <a id="review-link"></a>
 ## 3. Step 1: Get your Google review link and QR code
