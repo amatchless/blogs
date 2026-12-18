@@ -54,7 +54,7 @@ In practice, the line items on a quote fall into these buckets:
 - **Off-page:** earning mentions and links from relevant sites, not buying them in bulk.
 - **Reporting:** a monthly report built on Google Search Console and Analytics data you can see yourself.
 
-The tier you pay for decides how much of each bucket you actually get.
+The tier you pay for decides how much of each bucket you actually get. For a month-by-month view of what a good retainer should deliver, see our guide to [what expert SEO services should include](https://amatchless.com/expert-seo-services-what-to-expect/).
 
 <a id="seo-price-delhi"></a>
 ## How much do SEO services cost in Delhi? Pricing models compared
