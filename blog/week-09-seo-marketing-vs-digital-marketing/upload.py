@@ -12,7 +12,7 @@ S.auth = (os.environ['WP_USER'], os.environ['WP_APP_PASSWORD'])
 
 class HTTPErr(Exception): pass
 
-def req(method, path, data=None, raw=None, headers=None, tries=4):
+def req(method, path, data=None, raw=None, headers=None, tries=8):
     import time
     for i in range(tries):
         r = S.request(method, API + path, json=data, data=raw, headers=headers or {}, timeout=120)
