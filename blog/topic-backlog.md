@@ -18,7 +18,7 @@ From 27 Nov 2026 the owner's strategy sheet runs in sheet order (adopted 19 Nov 
 | 6 | Fri 4 Dec | Live (4 Dec) | SEO Consultant vs SEO Agency in Delhi NCR: Which Is Right for Your Business Stage? | seo consultant in delhi |
 | 7 | Fri 11 Dec | Live (11 Dec) | Local SEO in Delhi: How to Rank in Google Maps and 'Near Me' Searches (Step-by-Step) | local seo in delhi |
 | 8 | Fri 18 Dec | Live (18 Dec) | Expert SEO Services: What a Professional SEO Retainer Should Include in 2026 (Rankings and AI Answers) | expert seo services |
-| 9 | Fri 25 Dec | Planned | SEO Marketing vs Digital Marketing: What an SEO Marketing Agency Does and When You Need More | seo marketing agency |
+| 9 | Fri 25 Dec | Live (25 Dec) | SEO Marketing vs Digital Marketing: What an SEO Marketing Agency Does and When You Need More | seo marketing agency |
 | 10 to 19 | Fri 1 Jan to Fri 5 Mar 2027 | Planned | Strategy sheet posts 6 to 15, in sheet order | see the strategy-sheet calendar |
 
 ## Unscheduled backlog (for after the strategy sheet ends, from 12 Mar 2027, or if the owner asks)
