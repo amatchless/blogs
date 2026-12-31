@@ -15,6 +15,7 @@ Fixed for every cover (brand and crop rules): 1600x1000 JPG, brand palette and f
 | 7 | Local SEO in Delhi (Google Maps and near me) | Orange (#FF7A1A) with concentric radar rings (some dashed) and square-dot grids at the edges | Search-bar card on top, big two-line headline in the centre, a pink map pin at the bottom centre with tilted area tags around it, logo pill bottom centre | "near me" search bar + location pin with distance rings and Delhi area tags (Rohini, Dwarka, Laxmi Nagar, Saket) |
 | 8 | Expert SEO services (what a retainer should include) | Lilac (#C9BEFF) graph-paper grid | Ink tag + centred headline with purple highlight on top, then a big tilted clipboard in the centre-bottom with three checklist rows and a logo + pink sticker footer | Clipboard checklist (Month 1 / Months 2-3 / Months 4-6 ticks), AI and SEO speech bubbles, pencil and sparkles at the edges |
 | 9 | SEO marketing vs digital marketing | Ink (#0E0B1F) night sky with diagonal multicolour rain dashes | Yellow tag + two-line centred white headline (pink highlight on SEO) on top, a big umbrella in the centre-bottom with a pink J handle, white sticker card bottom right, logo pill bottom left | Digital marketing umbrella: canopy split into five coloured wedges (Ads, Social, SEO, Content, Email) with SEO the big yellow centre wedge, raindrops and sparkles at the edges |
+| 10 | Digital marketing cost in India (2027) | Light pink (#FFD3E6) with a scattered faint rupee-symbol pattern | Ink tag + two-line centred headline (purple highlight on "cost") on top, a big tilted ink calculator in the centre-bottom, a white sticker card left and a yellow sticker card right, logo pill bottom left | Budget calculator: screen "₹ ? /mo, fees + ad spend", keys SEO / ADS / SOCIAL / CONTENT / CREATORS / GST / =, rupee coins and sparkles at the edges |
 
 ## Ideas not used yet
 
@@ -24,5 +25,6 @@ Fixed for every cover (brand and crop rules): 1600x1000 JPG, brand palette and f
 - White background with a thick coloured frame (used in week 5 with price tags), one oversized icon or sticker cluster (trends and planning posts).
 - **Photo-style collage** of cut-out cards (case-study-led posts).
 - A calendar or checklist object as the hero (planning posts). (Clipboard checklist used in week 8.)
+- (Calculator object as the hero used in week 10, cost post.)
 
 The original shared yellow design (weeks 1 and 2 until 18 Nov) is retired. Scripts: `covers-week-1-2.py`, week 3's `gen-graphics.py`.

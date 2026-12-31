@@ -21,7 +21,7 @@ Live on amatchless.com (WordPress REST API, 31 Dec): AI automation (`/ai-automat
 
 | # | Publish (Fri) | Title | Primary keyword | Slug | Status |
 |---|---|---|---|---|---|
-| Sheet 6 | 1 Jan 2027 | Digital Marketing Cost in India: Monthly Budgets, Pricing Models and Package Inclusions (2027) | digital marketing cost in india | `/digital-marketing-cost-india-guide/` | Planned (draft Thu 31 Dec) |
+| Sheet 6 | 1 Jan 2027 | Digital Marketing Cost in India: Monthly Budgets, Pricing Models and Package Inclusions (2027) | digital marketing cost in india | `/digital-marketing-cost-india-guide/` | Drafted (Thu 31 Dec, week-10 folder) |
 | Sheet 7 | 8 Jan 2027 | Ecommerce Marketing in India: What a D2C Brand Should Expect From an Agency in the First 90 Days | ecommerce marketing agency india | `/ecommerce-marketing-india-d2c-first-90-days/` | Planned |
 | Sheet 8 | 15 Jan 2027 | How to Judge a Digital Advertising Company in India: A ROAS-First Scorecard | digital advertising companies in india | `/how-to-choose-digital-advertising-company-india/` | Planned |
 | Sheet 9 | 22 Jan 2027 | Digital Marketing for Doctors in India: A Compliance-Aware Guide to Getting Patients Online | digital marketing for doctors in india | `/digital-marketing-for-doctors-india/` | Planned (ask owner about reviewer by Mon 18 Jan) |
