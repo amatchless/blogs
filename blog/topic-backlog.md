@@ -19,7 +19,7 @@ From 27 Nov 2026 the owner's strategy sheet runs in sheet order (adopted 19 Nov 
 | 7 | Fri 11 Dec | Live (11 Dec) | Local SEO in Delhi: How to Rank in Google Maps and 'Near Me' Searches (Step-by-Step) | local seo in delhi |
 | 8 | Fri 18 Dec | Live (18 Dec) | Expert SEO Services: What a Professional SEO Retainer Should Include in 2026 (Rankings and AI Answers) | expert seo services |
 | 9 | Fri 25 Dec | Live (25 Dec) | SEO Marketing vs Digital Marketing: What an SEO Marketing Agency Does and When You Need More | seo marketing agency |
-| 10 | Fri 1 Jan 2027 | Planned (draft Thu 31 Dec) | Digital Marketing Cost in India: Monthly Budgets, Pricing Models and Package Inclusions (2027) | digital marketing cost in india |
+| 10 | Fri 1 Jan 2027 | Live (1 Jan, WP 187) | Digital Marketing Cost in India: Monthly Budgets, Pricing Models and Package Inclusions (2027) | digital marketing cost in india |
 | 11 | Fri 8 Jan 2027 | Planned | Ecommerce Marketing in India: What a D2C Brand Should Expect From an Agency in the First 90 Days | ecommerce marketing agency india |
 | 12 | Fri 15 Jan 2027 | Planned | How to Judge a Digital Advertising Company in India: A ROAS-First Scorecard | digital advertising companies in india |
 | 13 | Fri 22 Jan 2027 | Planned (ask owner about reviewer by Mon 18 Jan) | Digital Marketing for Doctors in India: A Compliance-Aware Guide to Getting Patients Online | digital marketing for doctors in india |
